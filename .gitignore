@@ -1,0 +1,8 @@
+# Your personal hotkey map + Keychain item names — keep private, don't publish.
+keys.json
+
+# Per-machine paths/service. Copy from .env.example.
+.env
+
+# macOS cruft
+.DS_Store

@@ -1,0 +1,9 @@
+{
+  "service": "secretkeys",
+  "typeDelayMs": 12,
+  "clipboardClearSeconds": 30,
+  "entries": [
+    { "name": "example-login",  "mods": ["ctrl", "alt"], "key": "1", "mode": "type"  },
+    { "name": "example-secure", "mods": ["ctrl", "alt"], "key": "2", "mode": "paste" }
+  ]
+}
